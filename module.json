@@ -1,25 +1,12 @@
 {
     "metamodule": false,
-    "summary": "This file is a brief description of the module.\nIt will be displayed outside the list.\nNo formatting is supported.\n",
-    "sourceUrl": "https://github.com/KernelSU-Modules-Repo/org.kernelsu.example",
+    "summary": "Preload font modules for Android 12+.",
+    "sourceUrl": "https://github.com/KernelSU-Modules-Repo/fontloader",
     "additionalAuthors": [
         {
             "type": "add",
-            "name": "tiann",
-            "link": "https://github.com/tiann"
-        },
-        {
-            "type": "add",
-            "name": "Ylarod",
-            "link": "https://github.com/Ylarod"
-        },
-        {
-            "type": "add",
-            "name": "KernelSU-Bot"
-        },
-        {
-            "type": "remove",
-            "name": "someoneInContributorsWillRemove"
+            "name": "RikkaW",
+            "link": "https://github.com/RikkaW"
         }
     ]
 }
