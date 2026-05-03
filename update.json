@@ -1,6 +1,6 @@
 {
-  "version": "v1.2.2",
-  "versionCode": 31,
+  "version": "v1.2.3",
+  "versionCode": 33,
   "zipUrl": "https://github.com/KernelSU-Modules-Repo/fontloader/releases/latest/download/FontLoader.zip",
   "changelog": "https://raw.githubusercontent.com/KernelSU-Modules-Repo/fontloader/refs/heads/main/changelog.md"
 }

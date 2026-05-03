@@ -1,3 +1,3 @@
-# v1.2.2 Changelog
+# v1.2.3 Changelog
 
-Improve performance
+Fix some issues
